@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>联系咨询</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Designer</div>
+            <ul class="nav-links">
+                <li><a href="index.html">个人主页</a></li>
+                <li><a href="works.html">原创设计作品集</a></li>
+                <li><a href="resume.html">个人履历</a></li>
+                <li><a href="contact.html" class="active">联系咨询</a></li>
+            </ul>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <section class="hero" style="min-height: 60vh;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>联系咨询</h1>
+                <p>期待与您的合作，让我们一起创造精彩</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section contact-section">
+        <div class="container">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>工作地址</h4>
+                            <p>北京市朝阳区创意设计中心</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>联系电话</h4>
+                            <p>138-XXXX-XXXX</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>电子邮箱</h4>
+                            <p><a href="mailto:hello@designer.com">hello@designer.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-weixin"></i>
+                        </div>
+                        <div>
+                            <h4>微信联系</h4>
+                            <p>Designer_Studio</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-behance"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="glass-card contact-form">
+                    <h3>发送私信</h3>
+                    <form>
+                        <div class="form-group">
+                            <label for="name">您的姓名</label>
+                            <input type="text" id="name" placeholder="请输入您的姓名">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">电子邮箱</label>
+                            <input type="email" id="email" placeholder="请输入您的邮箱">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">留言内容</label>
+                            <textarea id="message" placeholder="请描述您的需求或想法..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                            <i class="fas fa-paper-plane"></i> 发送留言
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section services-section">
+        <div class="container">
+            <h2 class="section-title">服务内容</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.75rem;">
+                <div class="glass-card" style="padding: 2rem; text-align: center;">
+                    <div style="width: 65px; height: 65px; background: linear-gradient(135deg, rgba(3, 105, 161, 0.1), rgba(59, 130, 246, 0.1)); border-radius: var(--border-radius-sm); display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; font-size: 1.75rem; color: #0369a1;">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h4 style="font-size: 1.125rem; margin-bottom: 0.75rem; color: #0c4a6e;">品牌设计</h4>
+                    <p style="color: #475569; font-size: 0.875rem;">品牌策略、Logo设计、VI系统</p>
+                </div>
+                <div class="glass-card" style="padding: 2rem; text-align: center;">
+                    <div style="width: 65px; height: 65px; background: linear-gradient(135deg, rgba(3, 105, 161, 0.1), rgba(59, 130, 246, 0.1)); border-radius: var(--border-radius-sm); display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; font-size: 1.75rem; color: #0369a1;">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h4 style="font-size: 1.125rem; margin-bottom: 0.75rem; color: #0c4a6e;">UI/UX设计</h4>
+                    <p style="color: #475569; font-size: 0.875rem;">APP界面、网站设计、用户体验</p>
+                </div>
+                <div class="glass-card" style="padding: 2rem; text-align: center;">
+                    <div style="width: 65px; height: 65px; background: linear-gradient(135deg, rgba(3, 105, 161, 0.1), rgba(59, 130, 246, 0.1)); border-radius: var(--border-radius-sm); display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; font-size: 1.75rem; color: #0369a1;">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h4 style="font-size: 1.125rem; margin-bottom: 0.75rem; color: #0c4a6e;">平面设计</h4>
+                    <p style="color: #475569; font-size: 0.875rem;">海报、画册、包装设计</p>
+                </div>
+                <div class="glass-card" style="padding: 2rem; text-align: center;">
+                    <div style="width: 65px; height: 65px; background: linear-gradient(135deg, rgba(3, 105, 161, 0.1), rgba(59, 130, 246, 0.1)); border-radius: var(--border-radius-sm); display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; font-size: 1.75rem; color: #0369a1;">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <h4 style="font-size: 1.125rem; margin-bottom: 0.75rem; color: #0c4a6e;">动效设计</h4>
+                    <p style="color: #475569; font-size: 0.875rem;">动画制作、交互效果</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-nav">
+                <a href="index.html">个人主页</a>
+                <a href="works.html">原创设计作品集</a>
+                <a href="resume.html">个人履历</a>
+                <a href="contact.html">联系咨询</a>
+            </div>
+            <div class="social-links">
+                <a href="#" class="social-link"><i class="fab fa-behance"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p class="footer-copyright">© 2024 Designer. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
